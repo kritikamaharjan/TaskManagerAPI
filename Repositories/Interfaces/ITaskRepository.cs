@@ -6,6 +6,8 @@ namespace TaskManagerAPI.Repositories.Interfaces
 {
     public interface ITaskRepository
     {
+        // Task<IEnumerable<TaskItem>> GetAllTasksAsync();
+        Task<TaskItem> GetTaskByIdAsync(int id);
         Task<IEnumerable<TaskItem>> GetTasksByUserAsync(int userId);
         Task<TaskItem> CreateTaskAsync(TaskItem task);
         Task<TaskItem> UpdateTaskAsync(int id, TaskItem task);

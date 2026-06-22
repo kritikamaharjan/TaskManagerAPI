@@ -9,6 +9,7 @@
 /Users/nabishmansingh/github-projects/TaskManagerAPI/bin/Debug/net10.0/Azure.Core.dll
 /Users/nabishmansingh/github-projects/TaskManagerAPI/bin/Debug/net10.0/Azure.Identity.dll
 /Users/nabishmansingh/github-projects/TaskManagerAPI/bin/Debug/net10.0/Dapper.dll
+/Users/nabishmansingh/github-projects/TaskManagerAPI/bin/Debug/net10.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
 /Users/nabishmansingh/github-projects/TaskManagerAPI/bin/Debug/net10.0/Microsoft.AspNetCore.OpenApi.dll
 /Users/nabishmansingh/github-projects/TaskManagerAPI/bin/Debug/net10.0/Microsoft.Bcl.AsyncInterfaces.dll
 /Users/nabishmansingh/github-projects/TaskManagerAPI/bin/Debug/net10.0/Microsoft.Data.SqlClient.dll
@@ -56,6 +57,7 @@
 /Users/nabishmansingh/github-projects/TaskManagerAPI/obj/Debug/net10.0/TaskManagerAPI.csproj.CoreCompileInputs.cache
 /Users/nabishmansingh/github-projects/TaskManagerAPI/obj/Debug/net10.0/TaskManagerAPI.MvcApplicationPartsAssemblyInfo.cs
 /Users/nabishmansingh/github-projects/TaskManagerAPI/obj/Debug/net10.0/TaskManagerAPI.MvcApplicationPartsAssemblyInfo.cache
+/Users/nabishmansingh/github-projects/TaskManagerAPI/obj/Debug/net10.0/TaskManagerAPI.sourcelink.json
 /Users/nabishmansingh/github-projects/TaskManagerAPI/obj/Debug/net10.0/rjimswa.dswa.cache.json
 /Users/nabishmansingh/github-projects/TaskManagerAPI/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
 /Users/nabishmansingh/github-projects/TaskManagerAPI/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json

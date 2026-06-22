@@ -14,7 +14,29 @@ namespace TaskManagerAPI.Repositories
         {
             _db = db;
         }
-
+        // public async Task<IEnumerable<TaskItem>> GetAllTasksAsync()
+        // {
+        //     using (var connection = _db.CreateConnection())
+        //     {
+        //         var tasks = await connection.QueryAsync<TaskItem>(
+        //             "sp_GetAllTasks",
+        //             commandType: CommandType.StoredProcedure
+        //         );
+        //         return tasks;
+        //     }
+        // }
+        public async Task<TaskItem> GetTaskByIdAsync(int id)
+        {
+            using (var connection = _db.CreateConnection())
+            {
+                var task = await connection.QueryFirstOrDefaultAsync<TaskItem>(
+                    "sp_GetTaskById",
+                    new { Id = id },
+                    commandType: CommandType.StoredProcedure
+                );
+                return task;
+            }
+        }
         public async Task<IEnumerable<TaskItem>> GetTasksByUserAsync(int userId)
         {
             using (var connection = _db.CreateConnection())
@@ -30,6 +52,9 @@ namespace TaskManagerAPI.Repositories
 
         public async Task<TaskItem> CreateTaskAsync(TaskItem task)
         {
+            if (task == null)
+                throw new ArgumentNullException(nameof(task));
+
             using (var connection = _db.CreateConnection())
             {
                 await connection.ExecuteAsync(
